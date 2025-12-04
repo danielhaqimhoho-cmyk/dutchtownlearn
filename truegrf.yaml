@@ -1,4 +1,7 @@
 description: A new TrueGRF project
+grfid: f205a16f
 license: CC0-1.0
+name: dutchtownlearn
 type: townname
+url: https://github.com/danielhaqimhoho-cmyk/dutchtownlearn
 version: 6
